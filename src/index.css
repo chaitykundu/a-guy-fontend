@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@theme {
+  --color-primary-300: #8a9a80; /* lighter */
+  --color-primary-400: #718463; /* light-medium */
+  --color-primary-500: #5b7159; /* main primary */
+  --color-primary-600: #4a5c48; /* dark-medium */
+  --color-primary-700: #3b4738; /* darker */
+
+  --color-secondary: #5b7159;
+}
+
+textarea {
+  overflow: hidden; /* Optional: prevents scrolling */
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE 10+ */
+}
+
+textarea::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Edge */
+}
+
+.prose .katex-display {
+  display: block;
+  text-align: center;
+  margin: 1em 0;
+}
+
+.prose .katex {
+  font-size: 1.1em;
+}
